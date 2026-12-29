@@ -2,7 +2,7 @@
 
 Predicts whether a telecom customer is likely to leave, and serves the model through a FastAPI endpoint.
 
-**Live demo:** https://YOUR-APP.onrender.com/docs
+**Live demo:** https://churn-prediction-api-aq2m.onrender.com/docs
 (The free server sleeps when idle, so the first request can be slow.)
 
 ## Data
